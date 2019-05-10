@@ -6,5 +6,5 @@ This work is try to enable the Model Checking formal method on edk2 firmware ver
 * CMU course: Bug Catching: Automated Program Verification https://www.cs.cmu.edu/~15414/schedule.html https://www.cs.cmu.edu/~15414/f17/schedule.html
 *  How CBMC Works: http://www.cs.tau.ac.il/~msagiv/courses/asv/BMC.pdf
 * Open-sourcing Facebook Infer: Identify bugs before you ship: https://code.fb.com/developer-tools/open-sourcing-facebook-infer-identify-bugs-before-you-ship/
-### 20190502
+* Abstract Interpretation in a Nutshell: https://www.di.ens.fr/~cousot/AI/IntroAbsInt.html
 
