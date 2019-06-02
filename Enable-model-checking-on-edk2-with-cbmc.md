@@ -7,4 +7,5 @@ This work is try to enable the Model Checking formal method on edk2 firmware ver
 *  How CBMC Works: http://www.cs.tau.ac.il/~msagiv/courses/asv/BMC.pdf
 * Open-sourcing Facebook Infer: Identify bugs before you ship: https://code.fb.com/developer-tools/open-sourcing-facebook-infer-identify-bugs-before-you-ship/
 * Abstract Interpretation in a Nutshell: https://www.di.ens.fr/~cousot/AI/IntroAbsInt.html
+* HotOS'19 - RedLeaf : Towards An Operating System for Safe and Verified Firmware: https://dl.acm.org/citation.cfm?id=3321449
 
